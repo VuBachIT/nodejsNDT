@@ -1,0 +1,242 @@
+<body>
+    <style>
+        .w3l-blogpost-content li {
+            list-style-type: circle;
+            font-size: 20px;
+        }
+
+        .site-header,
+        .blog-cat li {
+            list-style-type: none;
+        }
+
+        p,
+        ul {
+            margin-top: 10px;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+    </style>
+    <!-- header -->
+    <%- include('../partials/header',{ num : 3 }) %>
+        <!-- //header -->
+
+        <!-- inner banner -->
+        <section class="inner-banner py-5">
+            <div class="w3l-breadcrumb py-lg-5">
+                <div class="container pt-5 pb-sm-4">
+                    <h4 class="inner-text-title font-weight-bold pt-sm-5 pt-4">Dịch Vụ</h4>
+                    <ul class="breadcrumbs-custom-path">
+                        <li><a href="index.html">Trang Chủ</a></li>
+                        <li class="active"><i class="fas fa-angle-right mx-2"></i>Kiểm Tra Chụp Ảnh Bức Xạ</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- //inner banner -->
+        <!-- blog post -->
+        <section class="w3l-blogpost-content py-5">
+            <div class="container py-md-5 py-4">
+                <div class="row">
+                    <div class="text-11 col-lg-8 order-lg-last order-first">
+                        <div class="text11-content">
+                            <img src="../assets/images/bg1.jpg" class="img-fluid radius-image" alt="" />
+                            <h2 class="mt-4 text-danger h1">Kiểm Tra Chụp Ảnh Bức Xạ</h2>
+                            <p>Kiểm tra chụp ảnh bức xạ hay kiểm tra NDT bằng phương pháp chụp ảnh bức xạ (Radiographic
+                                Testing - RT) là một trong những phương pháp kiểm tra
+                                không phá hủy (NDT) có độ tin cậy cao, sử dụng tia X hoặc tia Gamma để kiểm tra cấu trúc
+                                bên
+                                trong vật liệu và mối hàn. Phương pháp này cho phép phát hiện khuyết tật thể tích như rỗ
+                                khí, rỗ co, nứt, xỉ hàn, thiếu ngấu… và lưu giữ kết quả dưới dạng phim hoặc ảnh kỹ thuật
+                                số.
+                                Với khả năng cung cấp hình ảnh trực quan về cấu trúc bên trong vật liệu, RT được ứng
+                                dụng
+                                rộng rãi trong các ngành dầu khí, năng lượng, đóng tàu, hàng không và chế tạo thiết bị
+                                áp
+                                lực.</p>
+                            <h5><span><i class="fas fa-angle-double-right"></i></span> Nguyên lí hoạt động</h5>
+                            <p>Khi tia bức xạ (X hoặc Gamma) đi qua vật liệu, cường độ bức xạ sẽ bị suy giảm khác nhau
+                                tùy
+                                thuộc vào độ dày và mật độ của vật liệu. Những vị trí có khuyết tật (như rỗ khí, nứt,
+                                tách
+                                lớp) sẽ làm tia bức xạ truyền qua khác biệt so với vùng bình thường. Kết quả này được
+                                ghi
+                                nhận trên phim bức xạ hoặc hệ thống chụp ảnh kỹ thuật số, tạo thành hình ảnh hiển thị vị
+                                trí
+                                và hình dạng khuyết tật.</p>
+                            <h5><span><i class="fas fa-angle-double-right"></i></span> Các thiết bị trong kiểm tra chụp
+                                ảnh
+                                bức xạ
+                            </h5>
+                            <p>Để thực hiện kiểm tra RT hiệu quả, các thiết bị chuyên dụng thường được sử dụng bao gồm:
+                            </p>
+                            <ul>
+                                <li>Nguồn bức xạ: Tia X (X-Ray tube) - thường dùng trong phòng kiểm tra, có khả năng
+                                    kiểm soát dải năng lượng. Tia Gamma (Ir-192, Co-60, Se-75…) - thường dùng tại
+                                    hiện trường, nhỏ gọn, dễ di chuyển.</li>
+                                <li>Phim bức xạ hoặc thiết bị chụp ảnh kỹ thuật số (DR/CR system): Dùng để ghi lại
+                                    hình ảnh khuyết tật.</li>
+                                <li>Thiết bị xử lý phim: Hóa chất tráng rửa, máy tráng phim tự động.</li>
+                                <li>Thiết bị bảo vệ bức xạ: Buồng chì, tấm chắn, liều kế cá nhân để đảm bảo an toàn
+                                    cho kỹ thuật viên.
+                                </li>
+                                <li>Thiết bị đo bức xạ (Dosimeter, Survey Meter): Kiểm soát mức độ an toàn khi làm
+                                    việc.</li>
+                            </ul>
+                            <h5><span><i class="fas fa-angle-double-right"></i></span> Ưu điểm</h5>
+                            <ul>
+                                <li>Phát hiện chính xác các khuyết tật thể tích bên trong vật liệu.</li>
+                                <li>Cung cấp hình ảnh trực quan, dễ dàng phân tích và lưu trữ làm hồ sơ.</li>
+                                <li>Có thể áp dụng cho nhiều loại vật liệu và mối hàn có chiều dày khác nhau.</li>
+                                <li>Kết quả khách quan, có thể tái kiểm tra và đối chứng.</li>
+                            </ul>
+                            <h5><span><i class="fas fa-angle-double-right"></i></span> Hạn chế</h5>
+                            <ul>
+                                <li>Yêu cầu tuân thủ nghiêm ngặt các quy định về an toàn bức xạ.</li>
+                                <li>Thời gian kiểm tra và xử lý ảnh lâu hơn so với một số phương pháp khác.</li>
+                                <li>Cần không gian làm việc rộng và được cách ly an toàn.</li>
+                                <li>Chi phí trang thiết bị và vận hành tương đối cao.</li>
+                            </ul>
+                            <h5><span><i class="fas fa-angle-double-right"></i></span> Ứng dụng</h5>
+                            <ul>
+                                <li>Kiểm tra mối hàn bồn bể áp lực, đường ống dẫn dầu khí, kết cấu thép nặng.</li>
+                                <li>Đánh giá vật đúc, vật rèn để phát hiện rỗ khí, co ngót và tách lớp.</li>
+                                <li>Ngành hàng không, năng lượng, đóng tàu và chế tạo cơ khí chính xác.</li>
+                                <li>Lưu trữ hồ sơ chất lượng cho các dự án lớn, phục vụ công tác nghiệm thu và bảo
+                                    trì.</li>
+                            </ul>
+                            <h5><span><i class="fas fa-angle-double-right"></i></span> Về chúng tôi</h5>
+                            <p>Với đội ngũ phòng được đào tạo chuyên sâu, đầy đủ các chứng chỉ,
+                                cùng hệ thống thiết bị kiểm tra hiện đại, chúng tôi cam kết mang đến dịch vụ kiểm tra
+                                NDT
+                                chụp ảnh bức xạ chính xác - nhanh chóng - đáng tin cậy. Mọi quy trình được thực hiện
+                                theo
+                                tiêu chuẩn
+                                quốc tế, đáp ứng yêu cầu khắt khe nhất từ khách hàng.</p>
+                            <div class="service-contact">
+                                <p><i class="fas fa-phone"></i> Hotline: </p>
+                                <p><i class="fas fa-envelope-open" style="color:aquamarine;"></i> Email:</p>
+                                <p><i class="fab fa-facebook-f" style="color: blue;"></i> Facebook:</p>
+                                <p><i class="fa fa-globe" style="color: darkgoldenrod;"></i> Website:</p>
+                            </div>
+                            <div class="w3l-homeblock3 container">
+                                <div class="row justify-content-center mt-4">
+                                    <div class="col-lg-6 col-md-10 mb-4">
+                                        <div class="top-pic1">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-10 mt-md-0 mb-4">
+                                        <div class="top-pic2">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-10 mt-md-0 mb-4">
+                                        <div class="top-pic2">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-10 mt-md-0 mb-4">
+                                        <div class="top-pic2">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="sidebar-side col-lg-4 col-md-12 col-sm-12 mt-lg-0 mt-5 pe-md-5 order-lg-first order-last">
+                        <aside class="sidebar">
+                            <!--Blog Category Widget-->
+                            <div class="sidebar-widget sidebar-blog-category">
+                                <div class="sidebar-title">
+                                    <h4>Các Dịch Vụ Khác</h4>
+                                </div>
+                                <ul class="blog-cat">
+                                    <li><a href="/mt">Kiểm Tra Từ Tính</a></li>
+                                    <li><a href="/ut">Kiểm Tra Siêu Âm</a></li>
+                                    <li><a href="/pt">Kiểm Tra Thẩm Thấu Lỏng</a></li>
+                                    <li><a href="/et">Kiểm Tra Dòng Điện Xoáy</a></li>
+                                    <li><a href="/rt">Kiểm Tra Chụp Ảnh Bức Xạ</a></li>
+                                    <li><a href="/edu">Đào Tạo Kỹ Thuật NDT</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Popular Post Widget-->
+                            <div class="sidebar-widget popular-posts">
+                                <div class="sidebar-title">
+                                    <h4>Thông Tin Mới Nhất</h4>
+                                </div>
+
+                                <article class="post">
+                                    <figure class="post-thumb"><img src="../assets/images/blog-s1.jpg" alt=""
+                                            class="radius-image"></figure>
+                                    <div class="text"><a href="blog-single.html">A Better Alternative To Training
+                                            Student.
+                                        </a>
+                                    </div>
+                                    <div class="post-info">November 24, 2021</div>
+                                </article>
+
+                                <article class="post">
+                                    <figure class="post-thumb"><img src="../assets/images/blog-s2.jpg" alt=""
+                                            class="radius-image"></figure>
+                                    <div class="text"><a href="blog-single.html">How Technology Can Make Reading Better.
+                                        </a></div>
+                                    <div class="post-info">November 26, 2021</div>
+                                </article>
+
+                                <article class="post">
+                                    <figure class="post-thumb"><img src="../assets/images/blog-s3.jpg" alt=""
+                                            class="radius-image"></figure>
+                                    <div class="text"><a href="blog-single.html">Strategic Social Media & Evolution of
+                                            Visual.</a>
+                                    </div>
+                                    <div class="post-info">November 28, 2021</div>
+                                </article>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- //blog posts -->
+
+        <!-- footer -->
+        <%- include('../partials/footer') %>
+            <!-- //footer -->
+
+            <!-- Js scripts -->
+            <!-- move top -->
+            <button onclick="topFunction()" id="movetop" title="Go to top">
+                <span class="fas fa-level-up-alt" aria-hidden="true"></span>
+            </button>
+
+            <!-- //move top -->
+            <script src="../assets/js/scroll.js"></script>
+            <!-- common jquery plugin -->
+            <script src="../assets/js/jquery-3.3.1.min.js"></script>
+            <!-- //common jquery plugin -->
+
+            <!-- banner slider -->
+            <script src="../assets/js/banner.js"></script>
+            <!-- //banner slider -->
+
+            <!-- MENU-JS -->
+            <script src="../assets/js/menu.js"></script>
+            <!-- //MENU-JS -->
+
+            <!-- disable body scroll which navbar is in active -->
+            <script>
+                $(function () {
+                    $('.navbar-toggler').click(function () {
+                        $('body').toggleClass('noscroll');
+                    })
+                });
+            </script>
+            <!-- //disable body scroll which navbar is in active -->
+
+            <!-- bootstrap -->
+            <script src="../assets/js/bootstrap.min.js"></script>
+            <!-- //bootstrap -->
+            <!-- //Js scripts -->
+</body>
+
+</html>
