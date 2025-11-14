@@ -18,6 +18,10 @@ app.get('/about', (req, res) => {
     res.render('about',{head : 'Giới Thiệu'})
 })
 
+app.get('/contact', (req, res) => {
+    res.render('contact',{head : 'Liên Hệ'})
+})
+
 app.get('/:page', (req, res) => {
     let page = req.params.page
     console.log(page)

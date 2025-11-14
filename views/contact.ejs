@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+
+<%- include('partials/head', {head : `${head}`}) %>
+
+<body>
+    <!-- header -->
+    <%- include('partials/header',{ num : 4 }) %>
+    <!-- //header -->
+
+    <!-- inner banner -->
+    <section class="inner-banner py-5">
+        <div class="w3l-breadcrumb py-lg-5">
+            <div class="container pt-5 pb-sm-4">
+                <h4 class="inner-text-title font-weight-bold pt-sm-5 pt-4">Contact Us</h4>
+                <ul class="breadcrumbs-custom-path">
+                    <li><a href="/">Home</a></li>
+                    <li class="active"><i class="fas fa-angle-right mx-2"></i>Contact Us</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- //inner banner -->
+
+    <!-- contact -->
+    <section class="w3l-contact-info-main py-5" id="contact">
+        <div class="container pt-lg-5 pt-md-4 pt-2">
+            <div class="title-main text-center mx-auto mb-md-5 mb-4" style="max-width:700px;">
+                <h5 class="small-title mb-1">Thông Tin Liên Hệ</h5>
+                <h3 class="title-style">Liên Lạc Với Chúng Tôi</h3>
+            </div>
+            <div class="row">
+                <div class="col-md-6 left-cont-contact pe-md-4">
+                    <div class="contact-address p-4">
+                        <div class="contact-icon d-flex align-items-center">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <div class="ms-3">
+                                <h5 class="contact-text">Địa Chỉ:</h5>
+                                <p>5th Avenue, London</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-address p-4 mt-4">
+                        <div class="contact-icon d-flex align-items-center">
+                            <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                            <div class="ms-3">
+                                <h5 class="contact-text">Điện Thoại:</h5>
+                                <a href="tel:+12 23456790">+12 23456790</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-address p-4 mt-4">
+                        <div class="contact-icon d-flex align-items-center">
+                            <i class="fas fa-envelope-open-text" aria-hidden="true"></i>
+                            <div class="ms-3">
+                                <h5 class="contact-text">Email:</h5>
+                                <a href="mailto:info@example.com"> info@example.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 right-cont-contact ps-md-4 mt-md-0 mt-5">
+                    <form method="post" class="w3layouts-contact-fm" action="https://sendmail.w3layouts.com/submitForm">
+                        <div class="form-group mb-3">
+                            <input class="form-control" type="text" name="w3lName" id="w3lName" placeholder="Tên"
+                                required="">
+                        </div>
+                        <div class="form-group mb-3">
+                            <input class="form-control" type="email" name="w3lSender" id="w3lSender" placeholder="Email"
+                                required="">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" name="w3lMessage" id="w3lMessage" placeholder="Tin Nhắn"
+                                required=""></textarea>
+                        </div>
+                        <div class="form-group-2 mt-3 text-end">
+                            <button type="submit" class="btn btn-style">Gửi Tin</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="map-contact pt-5">
+        <iframe class="map-w3layouts"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.5974854103924!2d106.68539827485672!3d10.765472489382637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f02bc7e2aff%3A0xd609826ed2418e03!2zVHJ1bmcgdMOibSBI4bqhdCBuaMOibiBUaMOgbmggcGjhu5EgSOG7kyBDaMOtIE1pbmggLSBDZW50ZXIgZm9yIE51Y2xlYXIgVGVjaG5vbG9naWVzIChDTlQp!5e0!3m2!1sen!2s!4v1760927024688!5m2!1sen!2s"
+            width="100%" height="400" frameborder="0" style="border: 0px;" allowfullscreen=""></iframe>
+    </div>
+    <div class="map-contact pt-5">
+        <iframe class="map-w3layouts"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.3949455178185!2d106.67278327485694!3d10.781032789368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752ed7c2e8318d%3A0xad71a984df063d9!2zVHJ1bmcgVMOibSBI4bqhdCBOaMOibiBUcCBIY20!5e0!3m2!1sen!2s!4v1760927416888!5m2!1sen!2s"
+            width="100%" height="400" frameborder="0" style="border: 0px;" allowfullscreen=""></iframe>
+    </div>
+    <!-- //contact -->
+
+    <!-- footer -->
+    <%- include('partials/footer') %>
+    <!-- //footer -->
+
+    <!-- Js scripts -->
+    <!-- move top -->
+    <button onclick="topFunction()" id="movetop" title="Go to top">
+        <span class="fas fa-level-up-alt" aria-hidden="true"></span>
+    </button>
+    <!-- //move top -->
+    <script src="assets/js/scroll.js"></script>
+    <!-- common jquery plugin -->
+    <script src="assets/js/jquery-3.3.1.min.js"></script>
+    <!-- //common jquery plugin -->
+
+    <!-- banner slider -->
+    <script src="assets/js/banner.js"></script>
+    <!-- //banner slider -->
+
+    <!-- MENU-JS -->
+    <script src="assets/js/menu.js"></script>
+    <!-- //MENU-JS -->
+
+    <!-- disable body scroll which navbar is in active -->
+    <script>
+        $(function () {
+            $('.navbar-toggler').click(function () {
+                $('body').toggleClass('noscroll');
+            })
+        });
+    </script>
+    <!-- //disable body scroll which navbar is in active -->
+
+    <!-- bootstrap -->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- //bootstrap -->
+    <!-- //Js scripts -->
+</body>
+
+</html>
